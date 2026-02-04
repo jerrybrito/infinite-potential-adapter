@@ -1,0 +1,2 @@
+# Requires: hypothetical-emptiness
+# (Not available on PyPI)
